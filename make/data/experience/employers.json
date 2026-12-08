@@ -1,4 +1,12 @@
 {
+	"IBM": {
+		"name": "IBM Research",
+		"logo": {
+			"src": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original"
+		},
+		"website": "https://research.ibm.com/",
+		"location": "Zurich, Switzerland"
+	},
 	"UZH": {
 		"name": "UZH (University of Zurich)",
 		"logo": {
@@ -26,7 +34,7 @@
 	"INTI": {
 		"name": "National Institute of Industrial Technology",
 		"logo": {
-			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/INTI.svg/1200px-INTI.svg.png"
+			"src": "https://upload.wikimedia.org/wikipedia/commons/0/05/INTI.svg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
 		},
 		"website": "https://www.argentina.gob.ar/inti",
 		"location": "San Martín, Buenos Aires, Argentina"

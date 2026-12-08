@@ -1,15 +1,30 @@
 [
 	{
-		"position_name": "Researcher on Silicon Sensors",
+		"position_name": "R&D Hardware Developer",
+		"employer": "IBM",
+		"start_date": "Jul 2024",
+		"end_date": "present",
+		"description": "Electronics hardware developer supporting multiple research projects. Example projects include RF and microwave interconnects, cryogenic systems, analog amplifiers, hardware control electronics, and specialized test and measurement setups. Self-driven development: On my own initiative and beyond assigned responsibilities, advanced use of IBM Bob (AI agent) to build customized software solutions, orchestrate software packages, create simulation models, and design circuits, boosting my own productivity in day-to-day engineering work. Recently developed a >30k-line software package enabling AI agents to interact with live sessions of Cadence Allegro APD, realizing real-time AI-assisted circuit design, and successfully applied non-domain-specific AI models to automate numerous time-consuming operations.",
+		"responsibilities": [
+			"Support researchers with all electronics and hardware needs, translating their requirements into concrete solutions covering design, implementation, and commissioning.",
+			"Deliver interdisciplinary solutions spanning electronics, mechanics, optics, software, and data analysis.",
+			"Maintain and repair electronic laboratory equipment.",
+			"Advise and instruct researchers on electronics, electromagnetism, and circuit theory as needed."
+		],
+		"work_load": "Full-time",
+		"modality": "On-site"
+	},
+	{
+		"position_name": "Doctoral Researcher on Silicon Sensors",
 		"employer": "UZH",
 		"start_date": "Jun 2020",
-		"end_date": "present",
-		"description": "R&D in ultra fast silicon pixel particle detectors and ASICs for application in future collider experiments. I produced the most complete characterization of the novel TI-LGAD pixel technology up to date. Currently exploring machine learning reconstruction algorithms for the novel Resistive Silicon Detector (RSD) pixel technology.",
+		"end_date": "Jun 2024",
+		"description": "Research and development of ultrafast silicon pixel particle detectors and ASICs for future collider experiments. Produced the most complete characterization of the novel TI-LGAD pixel technology at the time of my graduation. Developed machine learning reconstruction algorithms for the novel Resistive Silicon Detector (RSD) pixel technology.",
 		"responsibilities": [
-			"Design and implement testing procedures and experimental setups for diverse pixel technologies.",
-			"Design and implement data analysis methodologies and algorithms.",
-			"Evaluate results and compare with state of the art in the ﬁeld.",
-			"Present results in conferences and publish in scientific journals."
+			"Design and implement test procedures and experimental setups for diverse pixel technologies.",
+			"Develop data analysis methodologies and algorithms.",
+			"Evaluate results against the state of the art in the field.",
+			"Present results at international conferences and publish in peer-reviewed scientific journals."
 		],
 		"work_load": "Full-time",
 		"modality": "On-site"
@@ -18,32 +33,32 @@
 		"position_name": "Lecture assistant",
 		"employer": "UZH",
 		"start_date": "Jun 2020",
-		"end_date": "present",
-		"description": "Lecture assistant in bachelor and master level courses. Some courses in which I have taught: Modern Physics 2, Experimental Methods in Particle Physics, Physics 2 for Life Sciences, Nuclear and Particle Physics Lab 1, etc.",
+		"end_date": "Jun 2024",
+		"description": "Teaching assistant for bachelor's and master's level courses, including Modern Physics 2, Experimental Methods in Particle Physics, Physics 2 for Life Sciences, and Nuclear and Particle Physics Lab 1.",
 		"responsibilities": [
-			"Teach students and answer questions.",
-			"Supervise exams.",
-			"Grade reports and exams.",
-			"Assist professors during lectures."
+			"Lead exercise sessions and provide student tutoring.",
+			"Supervise examinations.",
+			"Grade exams and student reports.",
+			"Support professors in delivering lectures."
 		],
 		"work_load": "Part-time",
 		"modality": "On-site"
 	},
 	{
-		"position_name": "Associate scientist",
+		"position_name": "Associate Scientist",
 		"employer": "CERN",
 		"start_date": "Sep 2022",
-		"end_date": "present",
-		"description": "User of CERN computing and large scale experimental facilities for my research on silicon pixels.",
+		"end_date": "Jun 2024",
+		"description": "Conducted research on silicon pixel detectors for the CMS Collaboration, exploiting CERN's large-scale experimental facilities and computing infrastructure.",
 		"work_load": "Full-time",
 		"modality": "Hybrid"
 	},
 	{
-		"position_name": "R&D Engineering Internship",
+		"position_name": "Internship in Silicon Detectors Lab",
 		"employer": "Fermilab",
 		"start_date": "Jun 2019",
 		"end_date": "Dec 2019",
-		"description": "Development and implementation of theoretical models and an experimental setup to test various hypotheses about fundamental physical interactions using silicon Skipper CCD detectors, lasers and non-linear birefringent optical materials. My work was published in Physical Review Quantum, one of the leading journals in the field.",
+		"description": "Developed and implemented theoretical models and an experimental setup to test hypotheses about fundamental physical interactions, using silicon Skipper-CCD detectors, lasers, and nonlinear birefringent optical materials. Results published in PRX Quantum, a leading journal in the field..",
 		"work_load": "Full-time",
 		"modality": "On-site"
 	},
@@ -52,16 +67,16 @@
 		"employer": "INTI",
 		"start_date": "Aug 2018",
 		"end_date": "May 2019",
-		"description": "Member of the Quantum Standards Laboratory in the metrology department. Worked on several projects that involved hardware design, data production, and data analysis.",
+		"description": "Member of the Quantum Standards Laboratory in the Metrology Department. Contributed to multiple projects spanning hardware design, data acquisition, and data analysis.",
 		"work_load": "Part-time",
 		"modality": "On-site"
 	},
 	{
-		"position_name": "R&D Metrology Internship",
+		"position_name": "R&D Metrology Intern",
 		"employer": "INTI",
 		"start_date": "Aug 2017",
 		"end_date": "Aug 2018",
-		"description": "Designed, simulated, implemented and tested an innovative geometry for a high precision AC voltage divider for application in metrology. The prototype reached an accuracy of ~99.8% in a range from DC up to 10 kHz. The project was selected for participation at the CPEM 2018 conference, in Paris, which is the most important conference worldwide in the domain of electromagnetic measurements. I was awarded an Early Career Grant for this project.",
+		"description": "Designed, simulated, built, and tested a novel geometry for a high-precision AC voltage divider for metrology applications. The prototype achieved ~99.8% accuracy from DC to 10 kHz. The project was selected for presentation at CPEM 2018 (Paris), the leading international conference on electromagnetic measurements, and received an Early Career Grant.",
 		"work_load": "Part-time",
 		"modality": "On-site"
 	},
@@ -70,15 +85,12 @@
 		"employer": "Senger Efectos",
 		"start_date": "Apr 2010",
 		"end_date": "Jun 2020",
-		"description": "Production of electronic equipment for musicians. As an entrepreneur, I was in charge of the complete process from conceptualization of products to customer attention. I had stock products as well as customized solutions for clients. Products included FX pedals, musical instruments (e.g. electric guitars), amplifiers, etc.",
+		"description": "Independent business producing electronic equipment for musicians, offering both stock products and customized client solutions. Product lines included effects pedals, amplifiers, and musical instruments (e.g., electric guitars).",
 		"responsibilities": [
-			"Product conception.",
-			"Technical design.",
-			"Suppliers.",
-			"Production.",
-			"Marketing.",
-			"Sales.",
-			"Attention to customers."
+			"Owned the complete business cycle, from product conception and technical design through production and sales.",
+			"Managed supplier relationships and procurement.",
+			"Built and served a customer base, including custom commissions.",
+			"Handled marketing and customer support."
 		],
 		"work_load": "Part-time",
 		"modality": "On-site"

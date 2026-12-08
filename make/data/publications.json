@@ -1,7 +1,19 @@
 [
 	{
-		"title": "Machine learning reconstruction algorithms for resistive silicon detectors",
-		"publication_date": "(In preparation)"
+		"title": "Proving analog in-memory training with fully parallel outer product in ReRAM crosspoint array",
+		"publisher": "Nature",
+		"journal": "npj Unconventional Computing",
+		"publication_date": "Dec 2026",
+		"DOI": "10.1038/s44335-026-00109-w",
+		"abstract": "Analog crossbar arrays have been extensively studied for inference, where circuit-level non-idealities such as parasitic wire resistance and crosstalk are now well understood, leading to concrete design rules and mitigation strategies. In contrast, on-chip training presents fundamentally different challenges: while prior work has largely focused on device-level non-idealities, the impact of circuit-level effects—particularly parasitic wires and write disturbances during parallel weight updates—remains largely unexplored. This work demonstrates the feasibility of open-loop, fully parallel stochastic weight updates in crosspoint arrays for in-situ learning. Using circuit-level simulations that incorporate a physics-based compact model of analog filamentary resistive random access memory, we show that parasitic wire resistance significantly degrades training accuracy unless explicitly mitigated. To address this challenge, we propose a novel weight update pulsing scheme that compensates for parasitic effects, recovers near-ideal learning performance, and avoids write disturbance during parallel weight updates. The proposed approach might make other disturbance-prone non-volatile memory technologies viable for O(1) analog training, overcoming the half-select limitations of state-of-the-art update schemes while providing a 20× reduction in outer-product energy consumption. Through comprehensive physics-based SPICE analysis, this work delivers the first realistic assessment of in-situ learning under circuit-level non-idealities, establishing a practical foundation for scalable analog training systems."
+	},
+	{
+		"title": "Update Disturbance-Resilient Analog ReRAM Crossbar Arrays for In-Memory Deep Learning Accelerators",
+		"publisher": "Wiley",
+		"journal": "Advanced Science",
+		"publication_date": "Sep 2026",
+		"DOI": "10.1002/advs.202504578",
+		"abstract": "Resistive memory (ReRAM) technologies with crossbar array architectures hold significant potential for analog AI accelerator hardware, enabling both in-memory inference and training. Recent developments have successfully demonstrated inference acceleration by offloading compute-heavy training workloads to off-chip digital processors. However, in-memory acceleration of training algorithms is crucial for more sustainable and power-efficient AI, but still in an early stage of research. This study addresses in-memory training acceleration using analog ReRAM arrays, focusing on a key challenge during fully parallel weight updates: disturbances of the weight values in cross-point devices. A ReRAM device solution is presented on 350 nm silicon technology, utilizing a resistive switching conductive metal oxide (CMO) formed on a nanoscale conductive filament within a HfOx layer. The devices not only exhibit 60 ns fast, non-volatile analog switching, but also demonstrates outstanding resilience to update disturbances, enduring over 100k pulses. The disturbance tolerance of the ReRAM is analyzed using COMSOL Multiphysics simulations, modeling the filament-induced thermoelectric energy concentration that results in highly nonlinear device responses to input voltage amplitudes. Disturbance-free parallel weight mapping is also demonstrated on the back-end-of-line integrated ReRAM array chip. Finally, comprehensive hardware-aware neural network simulations validate the potential of the ReRAM for in-memory deep learning accelerators capable of fully parallel weight updates."
 	},
 	{
 		"title": "A Comprehensive Characterization of the TI-LGAD Technology",

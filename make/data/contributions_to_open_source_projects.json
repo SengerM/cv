@@ -1,41 +1,53 @@
 [
 	{
-		"internal_name": "cpython_argparse_help",
-		"project_name": "cpython",
-		"project_url": "https://github.com/python/cpython",
-		"description": "Bug fix and feature enhancement for help messages in the argparse module of Python.",
-		"my_contribution_url": "https://github.com/python/cpython/pull/27923",
-		"status": "open",
-		"languages_used": ["python"],
-		"project_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1869px-Python-logo-notext.svg.png"
-	},
-	{
 		"internal_name": "scipy_landau",
 		"project_name": "SciPy",
 		"project_url": "https://github.com/scipy/scipy",
-		"description": "Landau probability distribution, approximately 1500 times faster than the previous, more general, Lévy stable distribution.",
+		"description": "Landau probability distribution, approximately 1500 times faster than the previous implementation.",
 		"my_contribution_url": "https://github.com/scipy/scipy/pull/19145",
 		"status": "open",
 		"languages_used": ["python"],
 		"project_logo": "https://scipy.org/images/logo.svg"
 	},
 	{
-		"internal_name": "gdsCAD_installation_breaking_patch",
-		"project_name": "gdsCAD",
-		"project_url": "https://github.com/hohlraum/gdsCAD",
-		"description": "Patch to fix package instsallation.",
-		"my_contribution_url": "https://github.com/hohlraum/gdsCAD/pull/69",
-		"status": "open",
-		"languages_used": ["python"]
+		"internal_name": "sensirion_i2c_sen5x",
+		"project_name": "python-i2c-sen5x",
+		"project_url": "https://github.com/Sensirion/python-i2c-sen5x",
+		"description": "API improvement.",
+		"my_contribution_url": "https://github.com/Sensirion/python-i2c-sen5x/pull/5",
+		"status": "merged",
+		"languages_used": ["python"],
+		"project_logo": ""
 	},
 	{
-		"internal_name": "minimalmodbus_nonstandard_address",
-		"project_name": "MinimalModbus",
-		"project_url": "https://github.com/pyhys/minimalmodbus",
-		"description": "Patch for compatibility with non standard equipment using the modbus protocol.",
-		"my_contribution_url": "https://github.com/pyhys/minimalmodbus/pull/82",
+		"internal_name": "openEMS_1",
+		"project_name": "openEMS",
+		"project_url": "https://github.com/thliebig/openEMS",
+		"description": "Multiple bug fixes and improvements.",
+		"my_contribution_url": "https://github.com/thliebig/openEMS/pull/158",
+		"status": "merged",
+		"languages_used": ["python"],
+		"project_logo": ""
+	},
+	{
+		"internal_name": "pymeasure",
+		"project_name": "pymeasure",
+		"project_url": "https://github.com/pymeasure/pymeasure",
+		"description": "Suggested API improvement.",
+		"my_contribution_url": "https://github.com/pymeasure/pymeasure/pull/1153",
 		"status": "open",
-		"languages_used": ["python"]
+		"languages_used": ["python"],
+		"project_logo": ""
+	},
+	{
+		"internal_name": "KiCad",
+		"project_name": "KiCad",
+		"project_url": "https://www.kicad.org/",
+		"description": "Submitted multiple symbols and footprints to the KiCad libraries.",
+		"my_contribution_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/merge_requests/5274#note_3805463350",
+		"status": "open",
+		"languages_used": ["python"],
+		"project_logo": ""
 	},
 	{
 		"internal_name": "lantz_project",
