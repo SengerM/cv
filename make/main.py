@@ -83,7 +83,7 @@ def generate_experience():
 						tags.span(employers_data[employer_key]['location'])
 						tags.span(FIELDS_SEPARATOR)
 						tags.span(experience['modality'])
-					tags.div(experience['description'])
+					tags.div(dominate.util.raw(experience['description']))
 					if 'responsibilities' in experience:
 						tags.div('Responsibilities:')
 						with tags.ul(style='margin: 0px;'):
