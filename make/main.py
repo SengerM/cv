@@ -252,7 +252,7 @@ def generate_skills():
 def generate_presentations_in_conferences_and_events():
 	presentations_data = pandas.read_csv(
 		'data/presentations.csv',
-		date_parser = lambda x: datetime.datetime.strptime(x, '%m/%d/%y'),
+		date_format = '%m/%d/%y',
 		parse_dates = ['date'],
 		dtype = {
 			'event_name': str,
